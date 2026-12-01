@@ -171,10 +171,10 @@ Microsoft Storeからダウンロード可能です。
 ### ビルドとテストの実行
 ```powershell
 # クリーン & ビルド & 単体テスト（全58件）の一括実行
-pwsh -File H:\Antigravity\ChordLaunchpad-v2\build.ps1
+pwsh -File H:\Claude\ChordLaunchpad-v2\build.ps1
 
 # 配布パッケージ（ポータブル版ZIP & インストーラーEXE）の一括生成
-pwsh -File H:\Antigravity\ChordLaunchpad-v2\package.ps1
+pwsh -File H:\Claude\ChordLaunchpad-v2\package.ps1
 ```
 
 ---
